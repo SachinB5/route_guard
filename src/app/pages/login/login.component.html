@@ -1,0 +1,35 @@
+<section class="vh-100 d-flex align-items-center bg-info">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+              <label for="username" class="form-label">Username</label>
+              <input
+                type="email"
+                name="username"
+                id="username"
+                class="form-control mb-3 border border-dark"
+                formControlName="username"
+              />
+
+              <label for="password" class="form-label">Password</label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                formControlName="password"
+                class="form-control mb-3 border border-dark"
+              />
+
+              <button class="btn btn-primary w-100 mt-2" type="submit">
+                Login
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
